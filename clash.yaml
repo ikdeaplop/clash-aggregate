@@ -1,4 +1,4 @@
-# aggregated 2026-12-13 14:14 CST, 40 nodes, auto-updated
+# prepared 2026-12-13: cleaned malformed-SNI HY2, TCP/HY2 split groups, X-FAST url-test without expected-status
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -16,13 +16,6 @@ dns:
   - 8.8.8.8
   - 1.1.1.1
 proxies:
-- name: 🇭🇰HK hysteria2-2152761534
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
-  type: hysteria2
 - name: 🇭🇰HK hysteria2-2152213182
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -30,33 +23,12 @@ proxies:
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: 🇭🇰HK hysteria2-1832765391
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https://t.me/clashv8
-  type: hysteria2
-- name: 🇭🇰HK hysteria2-1832880264
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
 - name: 🇭🇰HK hysteria2-1832764034
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: 🇭🇰HK hysteria2-1853331617
-  password: b0917015b656b3dd2286b5633af0c5c1
-  port: 50160
-  server: 31.57.248.176
-  skip-cert-verify: true
-  sni: ''
   type: hysteria2
 - name: 🇯🇵JP hysteria2-2149592580
   password: FuxeHy2_2026Pass
@@ -79,13 +51,6 @@ proxies:
   skip-cert-verify: true
   sni: bing.com
   type: hysteria2
-- name: 🇯🇵JP hysteria2-1827145136
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
 - name: '[AutoMerge] 🇯🇵242841 | ⚡️Telegram = t.me/S... | 2120ms'
   password: Qgzr9bt3Mk1I7JBPePZa1Q==
   port: 16888
@@ -100,20 +65,6 @@ proxies:
   server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
   sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
-  type: hysteria2
-- name: 🇹🇼TW hysteria2-2076273602
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%25253a
-  type: hysteria2
-- name: 🇹🇼TW hysteria2-1854030061
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 160.187.100.109
-  skip-cert-verify: true
-  sni: 'off'
   type: hysteria2
 - name: 🇸🇬SG hysteria2-1828373659
   password: f87376e17da040ed04c9665ce8972930
@@ -431,27 +382,103 @@ proxies:
   tls: false
   skip-cert-verify: false
 proxy-groups:
-- name: AUTO
+- name: X-FAST
   type: url-test
   url: https://x.com/favicon.ico
-  interval: 180
-  tolerance: 30
-  expected-status: 200
+  interval: 120
+  tolerance: 50
   proxies:
-  - 🇭🇰HK hysteria2-2152761534
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG 2
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇯🇵 日本 | JPN 2
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇹🇼TW台湾丨yoyapai.com (3)
+  - 🇭🇰HK vless-2155457302
+  - 🇭🇰HK vless-2149592593
+  - 🇭🇰HK vless-1827151311
+  - 🇭🇰HK vless-2074249490
+  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG 4
+  - 🇭🇰 香港 | HKG 5
+  - 🇭🇰_香港 (3)
+  - 🇭🇰_香港 (5)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832765391
-  - 🇭🇰HK hysteria2-1832880264
   - 🇭🇰HK hysteria2-1832764034
-  - 🇭🇰HK hysteria2-1853331617
   - 🇯🇵JP hysteria2-2149592580
   - 🇯🇵JP hysteria2-2154233216
   - 🇯🇵JP hysteria2-2052923665
-  - 🇯🇵JP hysteria2-1827145136
   - '[AutoMerge] 🇯🇵242841 | ⚡️Telegram = t.me/S... | 2120ms'
   - 🇹🇼TW hysteria2-1828372303
-  - 🇹🇼TW hysteria2-2076273602
-  - 🇹🇼TW hysteria2-1854030061
+  - 🇸🇬SG hysteria2-1828373659
+- name: AUTO-TCP
+  type: url-test
+  url: https://x.com/favicon.ico
+  interval: 180
+  tolerance: 50
+  proxies:
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG 2
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇯🇵 日本 | JPN 2
+  - 🇹🇼TW台湾丨yoyapai.com
+  - 🇹🇼TW台湾丨yoyapai.com (2)
+  - 🇹🇼TW台湾丨yoyapai.com (3)
+  - 🇭🇰HK vless-2155457302
+  - 🇭🇰HK vless-2149592593
+  - 🇭🇰HK vless-1827151311
+  - 🇭🇰HK vless-2074249490
+  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG 4
+  - 🇭🇰 香港 | HKG 5
+  - 🇭🇰_香港 (3)
+  - 🇭🇰_香港 (5)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
+- name: AUTO-HY2
+  type: url-test
+  url: https://x.com/favicon.ico
+  interval: 180
+  tolerance: 50
+  proxies:
+  - 🇭🇰HK hysteria2-2152213182
+  - 🇭🇰HK hysteria2-1832764034
+  - 🇯🇵JP hysteria2-2149592580
+  - 🇯🇵JP hysteria2-2154233216
+  - 🇯🇵JP hysteria2-2052923665
+  - '[AutoMerge] 🇯🇵242841 | ⚡️Telegram = t.me/S... | 2120ms'
+  - 🇹🇼TW hysteria2-1828372303
+  - 🇸🇬SG hysteria2-1828373659
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 180
+  tolerance: 50
+  proxies:
+  - 🇭🇰HK hysteria2-2152213182
+  - 🇭🇰HK hysteria2-1832764034
+  - 🇯🇵JP hysteria2-2149592580
+  - 🇯🇵JP hysteria2-2154233216
+  - 🇯🇵JP hysteria2-2052923665
+  - '[AutoMerge] 🇯🇵242841 | ⚡️Telegram = t.me/S... | 2120ms'
+  - 🇹🇼TW hysteria2-1828372303
   - 🇸🇬SG hysteria2-1828373659
   - 🇭🇰 香港 | HKG
   - 🇭🇰 香港 | HKG 2
@@ -481,21 +508,17 @@ proxy-groups:
 - name: PROXY
   type: select
   proxies:
+  - X-FAST
+  - AUTO-TCP
+  - AUTO-HY2
   - AUTO
-  - 🇭🇰HK hysteria2-2152761534
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832765391
-  - 🇭🇰HK hysteria2-1832880264
   - 🇭🇰HK hysteria2-1832764034
-  - 🇭🇰HK hysteria2-1853331617
   - 🇯🇵JP hysteria2-2149592580
   - 🇯🇵JP hysteria2-2154233216
   - 🇯🇵JP hysteria2-2052923665
-  - 🇯🇵JP hysteria2-1827145136
   - '[AutoMerge] 🇯🇵242841 | ⚡️Telegram = t.me/S... | 2120ms'
   - 🇹🇼TW hysteria2-1828372303
-  - 🇹🇼TW hysteria2-2076273602
-  - 🇹🇼TW hysteria2-1854030061
   - 🇸🇬SG hysteria2-1828373659
   - 🇭🇰 香港 | HKG
   - 🇭🇰 香港 | HKG 2
@@ -523,9 +546,9 @@ proxy-groups:
   - 🇭🇰HK香港節點丨yoyapai.com (5)
   - 🇭🇰香港丨yoyapai.com
 rules:
-- DOMAIN-SUFFIX,x.com,AUTO
-- DOMAIN-SUFFIX,twitter.com,AUTO
-- DOMAIN-SUFFIX,twimg.com,AUTO
+- DOMAIN-SUFFIX,x.com,X-FAST
+- DOMAIN-SUFFIX,twitter.com,X-FAST
+- DOMAIN-SUFFIX,twimg.com,X-FAST
 - DOMAIN-SUFFIX,instagram.com,AUTO
 - DOMAIN-SUFFIX,cdninstagram.com,AUTO
 - DOMAIN-SUFFIX,youtube.com,AUTO
