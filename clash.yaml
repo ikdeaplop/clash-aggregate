@@ -1,4 +1,4 @@
-# aggregated 2026-12-16 14:11 CST, 33 nodes, auto-updated
+# aggregated 2026-12-17 01:29 CST, 33 nodes, auto-updated
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -18,40 +18,9 @@ dns:
   fallback-filter:
     geoip: false
 proxies:
-- name: 🇭🇰 香港 | HKG
-  server: jpaws.5560721.xyz
-  port: 49999
-  type: anytls
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
-  udp: true
-  sni: hkan.5560721.xyz
-  skip-cert-verify: true
-- name: 🇭🇰HK vless-2155457302
-  network: tcp
-  port: 443
-  server: 91.199.84.134
-  servername: ekb.eg
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- client-fingerprint: chrome
-  name: 🇭🇰HK vless-2170373954
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-    short-id: ca82ffe0b09674f2
-  server: 210.0.244.253
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇭🇰HK vless-2170628196
+  name: 🇭🇰HK vless-2170337377
   network: tcp
   port: 52014
   reality-opts:
@@ -63,7 +32,44 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇭🇰HK vless-2163662326
+- client-fingerprint: chrome
+  name: 🇭🇰HK vless-2167775336
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
+    short-id: ca82ffe0b09674f2
+  server: 210.0.244.253
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
+- name: 🇭🇰HK vless-2155457302
+  network: tcp
+  port: 443
+  server: 91.199.84.134
+  servername: ekb.eg
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK vless-2173237796
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+  server: 94.74.111.192
+  servername: dl.google.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+- name: 🇭🇰HK vless-2171221833
   network: tcp
   port: 56045
   server: 156.226.168.118
@@ -72,50 +78,34 @@ proxies:
   uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇭🇰HK vless-2113272736
-  network: raw
-  port: 35193
-  reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  server: hk3n.wxgqlfx.vip
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: 🇭🇰HK vless-1828531923
+  name: 🇭🇰HK vless-2153968568
   network: tcp
-  port: 35193
+  port: 443
   reality-opts:
-    public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-    short-id: e8daed2d
-  server: 156.226.168.221
-  servername: www.apple.com
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+  server: 8.210.92.38
+  servername: www.ebay.com
   tls: true
   type: vless
   udp: true
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-- name: 🇭🇰HK trojan-2149463363
-  password: UX82473651
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK vless-2174229783
+  network: tcp
   port: 443
-  server: 185.14.47.138
-  skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+  server: 94.74.122.68
+  servername: dl.google.com
+  tls: true
+  type: vless
   udp: true
-- name: 🇭🇰HK trojan-2155860656
-  password: UX82473651
-  port: 443
-  server: peaceful-lamprey.otter826.click
-  skip-cert-verify: true
-  sni: peaceful-lamprey.otter826.click
-  type: trojan
-  udp: true
+  uuid: 7bfb0c9a-7439-41c8-ad1c-cd922b60c958
 - type: vless
-  name: 香港
+  name: 🇭🇰_香港 (2)
   server: 191.223.39.205
   port: 443
   uuid: 3bb54318-f582-4f94-a311-6ee28c8f137b
@@ -130,38 +120,49 @@ proxies:
     public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
     short-id: c6b71ca78e0b8edf
 - type: vless
-  name: 香港 (2)
-  server: 138.249.14.235
+  name: 🇭🇰_香港 (7)
+  server: 191.223.39.67
   port: 443
-  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+  uuid: a25b0086-cb45-4dd0-a027-c06ff5e8ca76
   flow: xtls-rprx-vision
   udp: true
   tls: true
-  servername: by.global-cdn.org
-  sni: by.global-cdn.org
+  servername: www.17173.com
+  sni: www.17173.com
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   reality-opts:
-    public-key: VJW18faTJ9MNU_LWHziWlo-BTrevTZ9xxtaif553CRo
-    short-id: 7a3f9e2b1c8d4f6a
-- name: 🇯🇵 日本 | JPN
-  server: see.dongliyun.click
-  port: 35404
-  type: anytls
-  password: 3dffebd8-311a-4838-8e9b-55f887a044d8
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+- name: 🇭🇰HK trojan-2158904182
+  password: UX82473651
+  port: 443
+  server: 185.14.47.138
+  skip-cert-verify: false
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
   udp: true
+- name: 🇭🇰HK trojan-2155860656
+  password: UX82473651
+  port: 443
+  server: peaceful-lamprey.otter826.click
   skip-cert-verify: true
-- name: 🇯🇵 日本 | JPN 2
-  server: jpaws.5560721.xyz
-  port: 60000
-  type: anytls
-  password: 8502154e-381b-47f5-8d5e-14197f5b5bbc
+  sni: peaceful-lamprey.otter826.click
+  type: trojan
   udp: true
-  sni: jpan.5560721.xyz
+- name: 🇯🇵JP vless-2170213989
+  network: tcp
+  port: 443
+  server: 85.234.83.253
+  servername: 85.234.83.253
   skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2166444290
+  name: 🇯🇵JP vless-2161636398
   network: raw
   port: 443
   reality-opts:
@@ -173,10 +174,10 @@ proxies:
   type: vless
   udp: true
   uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2158696828
-  network: raw
+  name: 🇯🇵JP vless-2164156260
+  network: tcp
   port: 443
   reality-opts:
     public-key: QoCCSRIMj631OMBMek7rWkL8MiZgHbhzjqwVObkLPwI
@@ -187,26 +188,30 @@ proxies:
   type: vless
   udp: true
   uuid: 6860a77e-bade-46f9-a014-07a9d5403e1f
-- name: 🇯🇵JP vless-2170213989
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP vless-2173169368
   network: tcp
   port: 443
-  server: 85.234.83.253
-  servername: 85.234.83.253
-  skip-cert-verify: true
+  reality-opts:
+    public-key: Iv0BYCcNWeUxk4m26bXXEM81je_IvyNsqGj3CiOF9Uo
+    short-id: e8cfbeb5d07bf120
+  server: web.aisearch66.com
+  servername: www.uniqlo.com
   tls: true
   type: vless
   udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🇯🇵JP vless-2002529790
+  uuid: 98177cb8-e43c-481a-9070-4a723e986166
+- name: 🇯🇵JP vless-2167832777
   network: ws
   port: 443
-  server: saas.sin.fan
-  servername: v2n6.11676767.xyz
+  server: 188.114.98.0
+  servername: jp3.yohototo.top
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇯🇵JP vless-2046935360
@@ -221,8 +226,21 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: firefox
-  name: 🇯🇵JP vless-2078101874
+- client-fingerprint: chrome
+  name: 🇯🇵JP vless-2041509429
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
+    short-id: 772bef67
+  server: 172.105.197.24
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+- client-fingerprint: ios
+  name: 🇯🇵JP vless-2081207757
   network: tcp
   port: 2053
   reality-opts:
@@ -234,68 +252,16 @@ proxies:
   type: vless
   udp: true
   uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-- name: 🇯🇵JP vless-2170433648
+- name: 🇯🇵JP vless-2027117812
   network: ws
   port: 443
-  server: 162.159.158.179
-  servername: iok990.pages.dev
+  server: 162.159.198.1
+  servername: v6-95o.pages.dev
   skip-cert-verify: false
   tls: true
   type: vless
   udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2121156906
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2050889348
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: _gFFckW3h8hFfllawgec9U2PDBeLJeCK_Jgk1S5tgC8
-    short-id: 536d7739
-  server: 139.162.91.247
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2097913337
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2069911775
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
 - client-fingerprint: chrome
   name: 🇯🇵JP vless-2107276048
   network: ws
@@ -309,6 +275,59 @@ proxies:
   type: vless
   udp: true
   uuid: 3bab6a50-6e9e-49b7-b3cb-35a8b698c99e
+- client-fingerprint: chrome
+  name: 🇯🇵JP vless-2097913337
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP vless-2169903509
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: qU5Hj4zl68gH-PoXoM8mFW0Ow0HT0xbxsbwgk5aQ0Co
+    short-id: e60808a5876b245d
+  server: 38.207.136.179
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
+- client-fingerprint: chrome
+  name: 🇯🇵JP vless-2097913302
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+- client-fingerprint: chrome
+  name: 🇯🇵JP vless-2121156906
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
+    short-id: 0c0c806b
+  server: 139.162.91.137
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
 - name: 🇭🇰HK hysteria2-2152213182
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -316,31 +335,38 @@ proxies:
   skip-cert-verify: true
   sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: 🇭🇰HK hysteria2-1832880264
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: t.me
-  type: hysteria2
-- name: 🇭🇰HK hysteria2-1871753077
+- name: 🇭🇰HK hysteria2-1828371668
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.89
   skip-cert-verify: true
-  sni: ''
+  sni: t.me
   type: hysteria2
-- name: 🇭🇰HK hysteria2-1853489155
+- name: 🇭🇰HK hysteria2-2116088134
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  type: hysteria2
+- name: 🇭🇰HK hysteria2-1853331545
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https3a2f2ft.me2fwangcai2efa3bfc3bcc3a1
+  sni: httpst.mewangcai2
   type: hysteria2
-- name: 🇯🇵JP hysteria2-2169428474
+- name: 🇯🇵JP hysteria2-2169428472
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
+  skip-cert-verify: true
+  sni: bing.com,jp,jp
+  type: hysteria2
+- name: 🇯🇵JP hysteria2-2171505926
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
   skip-cert-verify: true
   sni: off,jp,jp
   type: hysteria2
@@ -351,19 +377,12 @@ proxies:
   skip-cert-verify: true
   sni: 8.209.253.145
   type: hysteria2
-- name: 🇯🇵JP hysteria2-2075649694
-  password: oracle_hy2_pass_2026
+- name: 🇯🇵JP hysteria2-2173815775
+  password: YAzkouyV0NDkUEt0sZL0qQ
   port: 8443
-  server: 129.225.181.46
+  server: 107.149.185.105
   skip-cert-verify: true
-  sni: 129.225.181.46
-  type: hysteria2
-- name: 🇯🇵JP hysteria2-2158695933
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: false
-  sni: oracle.fuxe-source.top
+  sni: 107.149.185.105
   type: hysteria2
 proxy-groups:
 - name: X-FAST
@@ -373,39 +392,39 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰 香港 | HKG
+  - 🇭🇰HK vless-2170337377
+  - 🇭🇰HK vless-2167775336
   - 🇭🇰HK vless-2155457302
-  - 🇭🇰HK vless-2170373954
-  - 🇭🇰HK vless-2170628196
-  - 🇭🇰HK vless-2163662326
-  - 🇭🇰HK vless-2113272736
-  - 🇭🇰HK vless-1828531923
-  - 🇭🇰HK trojan-2149463363
+  - 🇭🇰HK vless-2173237796
+  - 🇭🇰HK vless-2171221833
+  - 🇭🇰HK vless-2153968568
+  - 🇭🇰HK vless-2174229783
+  - 🇭🇰_香港 (2)
+  - 🇭🇰_香港 (7)
+  - 🇭🇰HK trojan-2158904182
   - 🇭🇰HK trojan-2155860656
-  - 香港
-  - 香港 (2)
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2158696828
   - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2002529790
+  - 🇯🇵JP vless-2161636398
+  - 🇯🇵JP vless-2164156260
+  - 🇯🇵JP vless-2173169368
+  - 🇯🇵JP vless-2167832777
   - 🇯🇵JP vless-2046935360
-  - 🇯🇵JP vless-2078101874
-  - 🇯🇵JP vless-2170433648
-  - 🇯🇵JP vless-2121156906
-  - 🇯🇵JP vless-2050889348
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2069911775
+  - 🇯🇵JP vless-2041509429
+  - 🇯🇵JP vless-2081207757
+  - 🇯🇵JP vless-2027117812
   - 🇯🇵JP vless-2107276048
+  - 🇯🇵JP vless-2097913337
+  - 🇯🇵JP vless-2169903509
+  - 🇯🇵JP vless-2097913302
+  - 🇯🇵JP vless-2121156906
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832880264
-  - 🇭🇰HK hysteria2-1871753077
-  - 🇭🇰HK hysteria2-1853489155
-  - 🇯🇵JP hysteria2-2169428474
+  - 🇭🇰HK hysteria2-1828371668
+  - 🇭🇰HK hysteria2-2116088134
+  - 🇭🇰HK hysteria2-1853331545
+  - 🇯🇵JP hysteria2-2169428472
+  - 🇯🇵JP hysteria2-2171505926
   - 🇯🇵JP hysteria2-2152788660
-  - 🇯🇵JP hysteria2-2075649694
-  - 🇯🇵JP hysteria2-2158695933
+  - 🇯🇵JP hysteria2-2173815775
 - name: AUTO-TCP
   type: url-test
   url: https://x.com/favicon.ico
@@ -413,31 +432,31 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰 香港 | HKG
+  - 🇭🇰HK vless-2170337377
+  - 🇭🇰HK vless-2167775336
   - 🇭🇰HK vless-2155457302
-  - 🇭🇰HK vless-2170373954
-  - 🇭🇰HK vless-2170628196
-  - 🇭🇰HK vless-2163662326
-  - 🇭🇰HK vless-2113272736
-  - 🇭🇰HK vless-1828531923
-  - 🇭🇰HK trojan-2149463363
+  - 🇭🇰HK vless-2173237796
+  - 🇭🇰HK vless-2171221833
+  - 🇭🇰HK vless-2153968568
+  - 🇭🇰HK vless-2174229783
+  - 🇭🇰_香港 (2)
+  - 🇭🇰_香港 (7)
+  - 🇭🇰HK trojan-2158904182
   - 🇭🇰HK trojan-2155860656
-  - 香港
-  - 香港 (2)
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2158696828
   - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2002529790
+  - 🇯🇵JP vless-2161636398
+  - 🇯🇵JP vless-2164156260
+  - 🇯🇵JP vless-2173169368
+  - 🇯🇵JP vless-2167832777
   - 🇯🇵JP vless-2046935360
-  - 🇯🇵JP vless-2078101874
-  - 🇯🇵JP vless-2170433648
-  - 🇯🇵JP vless-2121156906
-  - 🇯🇵JP vless-2050889348
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2069911775
+  - 🇯🇵JP vless-2041509429
+  - 🇯🇵JP vless-2081207757
+  - 🇯🇵JP vless-2027117812
   - 🇯🇵JP vless-2107276048
+  - 🇯🇵JP vless-2097913337
+  - 🇯🇵JP vless-2169903509
+  - 🇯🇵JP vless-2097913302
+  - 🇯🇵JP vless-2121156906
 - name: AUTO-HY2
   type: url-test
   url: https://x.com/favicon.ico
@@ -446,13 +465,13 @@ proxy-groups:
   tolerance: 20
   proxies:
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832880264
-  - 🇭🇰HK hysteria2-1871753077
-  - 🇭🇰HK hysteria2-1853489155
-  - 🇯🇵JP hysteria2-2169428474
+  - 🇭🇰HK hysteria2-1828371668
+  - 🇭🇰HK hysteria2-2116088134
+  - 🇭🇰HK hysteria2-1853331545
+  - 🇯🇵JP hysteria2-2169428472
+  - 🇯🇵JP hysteria2-2171505926
   - 🇯🇵JP hysteria2-2152788660
-  - 🇯🇵JP hysteria2-2075649694
-  - 🇯🇵JP hysteria2-2158695933
+  - 🇯🇵JP hysteria2-2173815775
 - name: AUTO
   type: url-test
   url: https://x.com/favicon.ico
@@ -461,77 +480,77 @@ proxy-groups:
   tolerance: 20
   proxies:
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832880264
-  - 🇭🇰HK hysteria2-1871753077
-  - 🇭🇰HK hysteria2-1853489155
-  - 🇯🇵JP hysteria2-2169428474
+  - 🇭🇰HK hysteria2-1828371668
+  - 🇭🇰HK hysteria2-2116088134
+  - 🇭🇰HK hysteria2-1853331545
+  - 🇯🇵JP hysteria2-2169428472
+  - 🇯🇵JP hysteria2-2171505926
   - 🇯🇵JP hysteria2-2152788660
-  - 🇯🇵JP hysteria2-2075649694
-  - 🇯🇵JP hysteria2-2158695933
-  - 🇭🇰 香港 | HKG
+  - 🇯🇵JP hysteria2-2173815775
+  - 🇭🇰HK vless-2170337377
+  - 🇭🇰HK vless-2167775336
   - 🇭🇰HK vless-2155457302
-  - 🇭🇰HK vless-2170373954
-  - 🇭🇰HK vless-2170628196
-  - 🇭🇰HK vless-2163662326
-  - 🇭🇰HK vless-2113272736
-  - 🇭🇰HK vless-1828531923
-  - 🇭🇰HK trojan-2149463363
+  - 🇭🇰HK vless-2173237796
+  - 🇭🇰HK vless-2171221833
+  - 🇭🇰HK vless-2153968568
+  - 🇭🇰HK vless-2174229783
+  - 🇭🇰_香港 (2)
+  - 🇭🇰_香港 (7)
+  - 🇭🇰HK trojan-2158904182
   - 🇭🇰HK trojan-2155860656
-  - 香港
-  - 香港 (2)
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2158696828
   - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2002529790
+  - 🇯🇵JP vless-2161636398
+  - 🇯🇵JP vless-2164156260
+  - 🇯🇵JP vless-2173169368
+  - 🇯🇵JP vless-2167832777
   - 🇯🇵JP vless-2046935360
-  - 🇯🇵JP vless-2078101874
-  - 🇯🇵JP vless-2170433648
-  - 🇯🇵JP vless-2121156906
-  - 🇯🇵JP vless-2050889348
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2069911775
+  - 🇯🇵JP vless-2041509429
+  - 🇯🇵JP vless-2081207757
+  - 🇯🇵JP vless-2027117812
   - 🇯🇵JP vless-2107276048
+  - 🇯🇵JP vless-2097913337
+  - 🇯🇵JP vless-2169903509
+  - 🇯🇵JP vless-2097913302
+  - 🇯🇵JP vless-2121156906
 - name: PROXY
   type: select
   proxies:
   - X-FAST
   - AUTO-TCP
   - AUTO-HY2
-  - 🇭🇰 香港 | HKG
+  - 🇭🇰HK vless-2170337377
+  - 🇭🇰HK vless-2167775336
   - 🇭🇰HK vless-2155457302
-  - 🇭🇰HK vless-2170373954
-  - 🇭🇰HK vless-2170628196
-  - 🇭🇰HK vless-2163662326
-  - 🇭🇰HK vless-2113272736
-  - 🇭🇰HK vless-1828531923
-  - 🇭🇰HK trojan-2149463363
+  - 🇭🇰HK vless-2173237796
+  - 🇭🇰HK vless-2171221833
+  - 🇭🇰HK vless-2153968568
+  - 🇭🇰HK vless-2174229783
+  - 🇭🇰_香港 (2)
+  - 🇭🇰_香港 (7)
+  - 🇭🇰HK trojan-2158904182
   - 🇭🇰HK trojan-2155860656
-  - 香港
-  - 香港 (2)
-  - 🇯🇵 日本 | JPN
-  - 🇯🇵 日本 | JPN 2
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2158696828
   - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2002529790
+  - 🇯🇵JP vless-2161636398
+  - 🇯🇵JP vless-2164156260
+  - 🇯🇵JP vless-2173169368
+  - 🇯🇵JP vless-2167832777
   - 🇯🇵JP vless-2046935360
-  - 🇯🇵JP vless-2078101874
-  - 🇯🇵JP vless-2170433648
-  - 🇯🇵JP vless-2121156906
-  - 🇯🇵JP vless-2050889348
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2069911775
+  - 🇯🇵JP vless-2041509429
+  - 🇯🇵JP vless-2081207757
+  - 🇯🇵JP vless-2027117812
   - 🇯🇵JP vless-2107276048
+  - 🇯🇵JP vless-2097913337
+  - 🇯🇵JP vless-2169903509
+  - 🇯🇵JP vless-2097913302
+  - 🇯🇵JP vless-2121156906
   - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1832880264
-  - 🇭🇰HK hysteria2-1871753077
-  - 🇭🇰HK hysteria2-1853489155
-  - 🇯🇵JP hysteria2-2169428474
+  - 🇭🇰HK hysteria2-1828371668
+  - 🇭🇰HK hysteria2-2116088134
+  - 🇭🇰HK hysteria2-1853331545
+  - 🇯🇵JP hysteria2-2169428472
+  - 🇯🇵JP hysteria2-2171505926
   - 🇯🇵JP hysteria2-2152788660
-  - 🇯🇵JP hysteria2-2075649694
-  - 🇯🇵JP hysteria2-2158695933
+  - 🇯🇵JP hysteria2-2173815775
 rules:
 - DOMAIN-SUFFIX,x.com,X-FAST
 - DOMAIN-SUFFIX,twitter.com,X-FAST
