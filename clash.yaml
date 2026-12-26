@@ -1,4 +1,4 @@
-# aggregated 2026-12-26 01:50 CST, 33 nodes, auto-updated
+# aggregated 2026-12-26 13:48 CST, 33 nodes, auto-updated
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -18,23 +18,30 @@ dns:
   fallback-filter:
     geoip: false
 proxies:
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇭🇰HK vless-2175746652
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 151.247.44.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
+- type: anytls
+  name: 🇭🇰HK香港丨yoyapai.com
+  server: 5641sdds.df6h451rh.xin
+  port: 443
+  password: 0324fbc29561
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  servername: images.ctfassets.net
+  sni: images.ctfassets.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: anytls
+  name: 🇭🇰HK香港丨yoyapai.com (2)
+  server: ibsdsf.df6h451rh.xin
+  port: 443
+  password: 2902c46c8493
+  udp: true
+  tls: true
+  servername: docs.microsoft.com
+  sni: docs.microsoft.com
+  skip-cert-verify: false
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇭🇰HK vless-2181821095
+  name: 🇭🇰HK vless-2185710361
   network: tcp
   port: 52014
   reality-opts:
@@ -46,33 +53,238 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇭🇰HK vless-2155457302
-  network: tcp
-  port: 443
-  server: 91.199.84.134
-  servername: ekb.eg
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- client-fingerprint: chrome
+- client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2181972867
+  name: 🇭🇰HK vless-2180983938
   network: tcp
   port: 52014
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.34
+  server: 151.247.44.7
   servername: cloudflare.com
   tls: true
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (3)
+  server: 91.193.58.209
+  port: 80
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram-WangCai2🇨🇳
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (4)
+  server: 91.193.58.197
+  port: 80
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram-WangCai2🇨🇳
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (5)
+  server: 91.193.58.179
+  port: 80
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram-WangCai2🇨🇳
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com
+  server: 91.193.58.93
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (2)
+  server: 91.193.58.195
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (3)
+  server: 91.193.58.141
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (4)
+  server: 91.193.58.117
+  port: 443
+  uuid: 9419f782-b18e-4c4b-ae95-a7a279fd021f
+  udp: true
+  tls: true
+  servername: jamph131-1228.pages.dev
+  sni: jamph131-1228.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: jamph131-1228.pages.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (5)
+  server: 91.193.58.93
+  port: 80
+  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram🇨🇳+@WangCai2
+    headers:
+      Host: plain-darkness-90ea.259.workers.dev
+- type: vless
+  name: 🇭🇰香港丨yoyapai.com
+  server: 104.171.136.112
+  port: 2200
+  uuid: bee21918-0933-430c-904b-c941b92256ba
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /v1
+- type: vless
+  name: 🇭🇰香港丨yoyapai.com (2)
+  server: 47.82.120.47
+  port: 43630
+  uuid: 01a95af3-a2f6-453e-9f88-b2fc011627cc
+  udp: true
+  tls: false
+  skip-cert-verify: false
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (6)
+  server: 91.193.58.243
+  port: 80
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram-WangCai2🇨🇳
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (7)
+  server: 91.193.58.246
+  port: 80
+  uuid: 26beb784-a664-4c3e-becf-0f0c12568b62
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram-WangCai2🇨🇳
+    headers:
+      Host: twilight-poetry-2bfe.218-699.workers.dev
+- type: vless
+  name: 🇭🇰HK香港節點丨yoyapai.com (6)
+  server: 91.193.58.92
+  port: 80
+  uuid: f2d55510-fa3c-4e3b-adfc-2d96fa399c19
+  udp: true
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /pyip=Telegram🇨🇳+@WangCai2
+    headers:
+      Host: plain-darkness-90ea.259.workers.dev
+- type: vless
+  name: 🇭🇰HK香港丨yoyapai.com (8)
+  server: 27.44.143.169
+  port: 14343
+  uuid: 1b60cff4-49ce-4bf3-9027-e4f9c47d6158
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2183440837
+  udp: true
+  tls: true
+  servername: thuk.huaweiyouxuan.com
+  sni: thuk.huaweiyouxuan.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- type: trojan
+  name: 🇭🇰HK香港丨yoyapai.com (9)
+  server: sclass-00.catcat321.com
+  port: 20103
+  password: d9064589-74af-432a-9390-5d8a9da281bf
+  udp: true
+  tls: true
+  servername: hk.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- type: vless
+  name: HK香港(mibei77.com 米贝节点分享)
+  server: cf.3666888.xyz
+  port: 443
+  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
+  udp: true
+  tls: true
+  servername: cf-1rm.pages.dev
+  sni: cf-1rm.pages.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  name: HK香港(mibei77.com 米贝节点分享) (2)
+  server: 216.167.115.108
+  port: 443
+  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
+  udp: true
+  tls: true
+  servername: tt.hysenvedio.top
+  sni: tt.hysenvedio.top
+  skip-cert-verify: false
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP vless-2181581207
   network: tcp
   port: 52014
   reality-opts:
@@ -84,9 +296,9 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2181821056
+  name: 🇯🇵JP vless-2176857899
   network: tcp
   port: 52014
   reality-opts:
@@ -98,135 +310,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: 🇯🇵JP vless-2170213989
-  network: tcp
-  port: 443
-  server: 85.234.83.253
-  servername: 85.234.83.253
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2221093789
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: aEkMbPshVpwIhQRtCkUsfkvEOcL0dm0Lyuf9MOIWVgc
-    short-id: cb8f5700dbc2f15f
-  server: 88.216.193.165
-  servername: jp.bvps.cloud
-  tls: true
-  type: vless
-  udp: true
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2183559418
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: D5omReftZmNLnHevok5eDP9GvOh3wzXCWMxWcytVFWA
-    short-id: b68f7194
-  server: 45.63.127.213
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 73b158d1-ee95-4970-ab37-aa2609612e9f
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2166444290
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA
-    short-id: 9de0781494911ff3
-  server: 103.137.215.121
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7d68db13-75fc-4b2f-a2c6-e4923dc3d308
-- name: 🇯🇵JP vless-2224522969
-  network: ws
-  port: 443
-  server: 104.18.99.69
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2225660392
-  network: ws
-  port: 443
-  server: www.hltv.org
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2196137162
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 82.47.148.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2181972857
-  network: tcp
-  port: 46977
-  reality-opts:
-    public-key: RWTIBtxJhuppZnWJWtQqYNlAIwHGPJt5m52lLdMLBB0
-    short-id: ''
-  server: 177.3.88.104
-  servername: www.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5ace207a-c6e5-4d76-9341-c0726e628fe1
-- name: 🇯🇵JP vless-2223706273
-  network: ws
-  port: 443
-  server: 104.25.240.209
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2220946971
-  network: ws
-  port: 443
-  server: 162.159.153.209
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2223706277
-  network: ws
-  port: 443
-  server: www.wto.org
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇯🇵JP vless-2071204411
@@ -241,9 +324,9 @@ proxies:
   type: vless
   udp: true
   uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
-- client-fingerprint: safari
+- client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇯🇵JP vless-2115982751
+  name: 🇯🇵JP vless-2176633115
   network: tcp
   port: 443
   reality-opts:
@@ -255,130 +338,63 @@ proxies:
   type: vless
   udp: true
   uuid: aadf7985-9cc4-456b-b8ec-7cdd7d5f11a6
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2097913337
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
-    short-id: 9dde1fdb
-  server: 45.76.100.165
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
-- name: 🇯🇵JP vless-2219643756
-  network: ws
-  port: 443
-  server: 172.66.0.172
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2219643744
-  network: ws
-  port: 443
-  server: 172.64.152.138
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2219643072
-  network: ws
-  port: 443
-  server: 188.164.248.18
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇯🇵JP vless-2221083752
-  network: ws
-  port: 443
-  server: time.is
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- client-fingerprint: chrome
-  name: 🇯🇵JP vless-2041509420
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: 4LfX16VwHkHQzoZ04o2VnO85N1o_Y8OcoJwfYdfaIGw
-    short-id: 0c0c806b
-  server: 139.162.91.137
-  servername: itunes.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e6575a1-459c-4077-ac3d-92dea966ad7c
-- name: 🇯🇵JP vless-2224522963
-  network: ws
-  port: 443
-  server: 104.17.187.57
-  servername: xx.jimobenpao.com
-  skip-cert-verify: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-- name: 🇭🇰HK hysteria2-2152213182
+- name: 🇭🇰HK hysteria2-2110318543
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 192.253.229.199
+  server: 202.146.222.89
   skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
+  sni: vk.com"
   type: hysteria2
-- name: 🇭🇰HK hysteria2-1827145886
+- name: 🇭🇰HK hysteria2-1828371354
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: 202.146.222.29
+  sni: speedtest.tinkoff.ru
   type: hysteria2
-- name: 🇯🇵JP hysteria2-2193745168
+- name: 🇭🇰HK hysteria2-2219622584
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.54
+  skip-cert-verify: true
+  sni: maps.google.com
+  type: hysteria2
+- name: 🇯🇵JP hysteria2-2172291489
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off,jp,jp,jp
+  sni: 129.225.181.46,jp,jp
   type: hysteria2
-- name: 🇯🇵JP hysteria2-2169428474
+- name: 🇯🇵JP hysteria2-2181555255
+  password: 9df5fd4683520f3ca1b87bf140efd3e3
+  port: 443
+  server: 185.184.223.135
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+- name: 🇯🇵JP hysteria2-2128485259
   password: u63SxILNwtrQZ7Y1ZrFaZfsA
   port: 8443
   server: 8.211.175.236
   skip-cert-verify: true
-  sni: off,jp,jp
+  sni: bing.com,jp
   type: hysteria2
-- name: 🇯🇵JP hysteria2-2227238045
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  port: 33000
+- type: hysteria2
+  name: JP日本(mibei77.com 米贝节点分享) (4)
   server: hy2.kipfel.dev
+  port: 33000
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  udp: true
+  servername: hy2.kipfel.dev
+  sni: hy2.kipfel.dev
   skip-cert-verify: false
-  sni: ''
-  type: hysteria2
-- name: 🇹🇼TW hysteria2-1827534250
+- name: 🇹🇼TW hysteria2-1828372812
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
-  sni: 127.0.0.1
-  type: hysteria2
-- name: 🇹🇼TW hysteria2-1828372700
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: 'https:'
+  sni: speedtest.tinkoff.ru
   type: hysteria2
 proxy-groups:
 - name: X-FAST
@@ -388,39 +404,39 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰HK vless-2175746652
-  - 🇭🇰HK vless-2181821095
-  - 🇭🇰HK vless-2155457302
-  - 🇯🇵JP vless-2181972867
-  - 🇯🇵JP vless-2183440837
-  - 🇯🇵JP vless-2181821056
-  - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2221093789
-  - 🇯🇵JP vless-2183559418
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2224522969
-  - 🇯🇵JP vless-2225660392
-  - 🇯🇵JP vless-2196137162
-  - 🇯🇵JP vless-2181972857
-  - 🇯🇵JP vless-2223706273
-  - 🇯🇵JP vless-2220946971
-  - 🇯🇵JP vless-2223706277
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com (2)
+  - 🇭🇰HK vless-2185710361
+  - 🇭🇰HK vless-2180983938
+  - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
+  - 🇭🇰香港丨yoyapai.com (2)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - HK香港(mibei77.com 米贝节点分享)
+  - HK香港(mibei77.com 米贝节点分享) (2)
+  - 🇯🇵JP vless-2181581207
+  - 🇯🇵JP vless-2176857899
   - 🇯🇵JP vless-2071204411
-  - 🇯🇵JP vless-2115982751
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2219643756
-  - 🇯🇵JP vless-2219643744
-  - 🇯🇵JP vless-2219643072
-  - 🇯🇵JP vless-2221083752
-  - 🇯🇵JP vless-2041509420
-  - 🇯🇵JP vless-2224522963
-  - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1827145886
-  - 🇯🇵JP hysteria2-2193745168
-  - 🇯🇵JP hysteria2-2169428474
-  - 🇯🇵JP hysteria2-2227238045
-  - 🇹🇼TW hysteria2-1827534250
-  - 🇹🇼TW hysteria2-1828372700
+  - 🇯🇵JP vless-2176633115
+  - 🇭🇰HK hysteria2-2110318543
+  - 🇭🇰HK hysteria2-1828371354
+  - 🇭🇰HK hysteria2-2219622584
+  - 🇯🇵JP hysteria2-2172291489
+  - 🇯🇵JP hysteria2-2181555255
+  - 🇯🇵JP hysteria2-2128485259
+  - JP日本(mibei77.com 米贝节点分享) (4)
+  - 🇹🇼TW hysteria2-1828372812
 - name: AUTO-TCP
   type: url-test
   url: https://x.com/favicon.ico
@@ -428,32 +444,31 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰HK vless-2175746652
-  - 🇭🇰HK vless-2181821095
-  - 🇭🇰HK vless-2155457302
-  - 🇯🇵JP vless-2181972867
-  - 🇯🇵JP vless-2183440837
-  - 🇯🇵JP vless-2181821056
-  - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2221093789
-  - 🇯🇵JP vless-2183559418
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2224522969
-  - 🇯🇵JP vless-2225660392
-  - 🇯🇵JP vless-2196137162
-  - 🇯🇵JP vless-2181972857
-  - 🇯🇵JP vless-2223706273
-  - 🇯🇵JP vless-2220946971
-  - 🇯🇵JP vless-2223706277
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com (2)
+  - 🇭🇰HK vless-2185710361
+  - 🇭🇰HK vless-2180983938
+  - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
+  - 🇭🇰香港丨yoyapai.com (2)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - HK香港(mibei77.com 米贝节点分享)
+  - HK香港(mibei77.com 米贝节点分享) (2)
+  - 🇯🇵JP vless-2181581207
+  - 🇯🇵JP vless-2176857899
   - 🇯🇵JP vless-2071204411
-  - 🇯🇵JP vless-2115982751
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2219643756
-  - 🇯🇵JP vless-2219643744
-  - 🇯🇵JP vless-2219643072
-  - 🇯🇵JP vless-2221083752
-  - 🇯🇵JP vless-2041509420
-  - 🇯🇵JP vless-2224522963
+  - 🇯🇵JP vless-2176633115
 - name: AUTO-HY2
   type: url-test
   url: https://x.com/favicon.ico
@@ -461,13 +476,14 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1827145886
-  - 🇯🇵JP hysteria2-2193745168
-  - 🇯🇵JP hysteria2-2169428474
-  - 🇯🇵JP hysteria2-2227238045
-  - 🇹🇼TW hysteria2-1827534250
-  - 🇹🇼TW hysteria2-1828372700
+  - 🇭🇰HK hysteria2-2110318543
+  - 🇭🇰HK hysteria2-1828371354
+  - 🇭🇰HK hysteria2-2219622584
+  - 🇯🇵JP hysteria2-2172291489
+  - 🇯🇵JP hysteria2-2181555255
+  - 🇯🇵JP hysteria2-2128485259
+  - JP日本(mibei77.com 米贝节点分享) (4)
+  - 🇹🇼TW hysteria2-1828372812
 - name: AUTO
   type: url-test
   url: https://x.com/favicon.ico
@@ -475,78 +491,78 @@ proxy-groups:
   lazy: false
   tolerance: 20
   proxies:
-  - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1827145886
-  - 🇯🇵JP hysteria2-2193745168
-  - 🇯🇵JP hysteria2-2169428474
-  - 🇯🇵JP hysteria2-2227238045
-  - 🇹🇼TW hysteria2-1827534250
-  - 🇹🇼TW hysteria2-1828372700
-  - 🇭🇰HK vless-2175746652
-  - 🇭🇰HK vless-2181821095
-  - 🇭🇰HK vless-2155457302
-  - 🇯🇵JP vless-2181972867
-  - 🇯🇵JP vless-2183440837
-  - 🇯🇵JP vless-2181821056
-  - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2221093789
-  - 🇯🇵JP vless-2183559418
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2224522969
-  - 🇯🇵JP vless-2225660392
-  - 🇯🇵JP vless-2196137162
-  - 🇯🇵JP vless-2181972857
-  - 🇯🇵JP vless-2223706273
-  - 🇯🇵JP vless-2220946971
-  - 🇯🇵JP vless-2223706277
+  - 🇭🇰HK hysteria2-2110318543
+  - 🇭🇰HK hysteria2-1828371354
+  - 🇭🇰HK hysteria2-2219622584
+  - 🇯🇵JP hysteria2-2172291489
+  - 🇯🇵JP hysteria2-2181555255
+  - 🇯🇵JP hysteria2-2128485259
+  - JP日本(mibei77.com 米贝节点分享) (4)
+  - 🇹🇼TW hysteria2-1828372812
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com (2)
+  - 🇭🇰HK vless-2185710361
+  - 🇭🇰HK vless-2180983938
+  - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
+  - 🇭🇰香港丨yoyapai.com (2)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - HK香港(mibei77.com 米贝节点分享)
+  - HK香港(mibei77.com 米贝节点分享) (2)
+  - 🇯🇵JP vless-2181581207
+  - 🇯🇵JP vless-2176857899
   - 🇯🇵JP vless-2071204411
-  - 🇯🇵JP vless-2115982751
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2219643756
-  - 🇯🇵JP vless-2219643744
-  - 🇯🇵JP vless-2219643072
-  - 🇯🇵JP vless-2221083752
-  - 🇯🇵JP vless-2041509420
-  - 🇯🇵JP vless-2224522963
+  - 🇯🇵JP vless-2176633115
 - name: PROXY
   type: select
   proxies:
   - X-FAST
   - AUTO-TCP
   - AUTO-HY2
-  - 🇭🇰HK vless-2175746652
-  - 🇭🇰HK vless-2181821095
-  - 🇭🇰HK vless-2155457302
-  - 🇯🇵JP vless-2181972867
-  - 🇯🇵JP vless-2183440837
-  - 🇯🇵JP vless-2181821056
-  - 🇯🇵JP vless-2170213989
-  - 🇯🇵JP vless-2221093789
-  - 🇯🇵JP vless-2183559418
-  - 🇯🇵JP vless-2166444290
-  - 🇯🇵JP vless-2224522969
-  - 🇯🇵JP vless-2225660392
-  - 🇯🇵JP vless-2196137162
-  - 🇯🇵JP vless-2181972857
-  - 🇯🇵JP vless-2223706273
-  - 🇯🇵JP vless-2220946971
-  - 🇯🇵JP vless-2223706277
+  - 🇭🇰HK香港丨yoyapai.com
+  - 🇭🇰HK香港丨yoyapai.com (2)
+  - 🇭🇰HK vless-2185710361
+  - 🇭🇰HK vless-2180983938
+  - 🇭🇰HK香港丨yoyapai.com (3)
+  - 🇭🇰HK香港丨yoyapai.com (4)
+  - 🇭🇰HK香港丨yoyapai.com (5)
+  - 🇭🇰HK香港節點丨yoyapai.com
+  - 🇭🇰HK香港節點丨yoyapai.com (2)
+  - 🇭🇰HK香港節點丨yoyapai.com (3)
+  - 🇭🇰HK香港節點丨yoyapai.com (4)
+  - 🇭🇰HK香港節點丨yoyapai.com (5)
+  - 🇭🇰香港丨yoyapai.com
+  - 🇭🇰香港丨yoyapai.com (2)
+  - 🇭🇰HK香港丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (7)
+  - 🇭🇰HK香港節點丨yoyapai.com (6)
+  - 🇭🇰HK香港丨yoyapai.com (8)
+  - 🇭🇰HK香港丨yoyapai.com (9)
+  - HK香港(mibei77.com 米贝节点分享)
+  - HK香港(mibei77.com 米贝节点分享) (2)
+  - 🇯🇵JP vless-2181581207
+  - 🇯🇵JP vless-2176857899
   - 🇯🇵JP vless-2071204411
-  - 🇯🇵JP vless-2115982751
-  - 🇯🇵JP vless-2097913337
-  - 🇯🇵JP vless-2219643756
-  - 🇯🇵JP vless-2219643744
-  - 🇯🇵JP vless-2219643072
-  - 🇯🇵JP vless-2221083752
-  - 🇯🇵JP vless-2041509420
-  - 🇯🇵JP vless-2224522963
-  - 🇭🇰HK hysteria2-2152213182
-  - 🇭🇰HK hysteria2-1827145886
-  - 🇯🇵JP hysteria2-2193745168
-  - 🇯🇵JP hysteria2-2169428474
-  - 🇯🇵JP hysteria2-2227238045
-  - 🇹🇼TW hysteria2-1827534250
-  - 🇹🇼TW hysteria2-1828372700
+  - 🇯🇵JP vless-2176633115
+  - 🇭🇰HK hysteria2-2110318543
+  - 🇭🇰HK hysteria2-1828371354
+  - 🇭🇰HK hysteria2-2219622584
+  - 🇯🇵JP hysteria2-2172291489
+  - 🇯🇵JP hysteria2-2181555255
+  - 🇯🇵JP hysteria2-2128485259
+  - JP日本(mibei77.com 米贝节点分享) (4)
+  - 🇹🇼TW hysteria2-1828372812
 rules:
 - DOMAIN-SUFFIX,x.com,X-FAST
 - DOMAIN-SUFFIX,twitter.com,X-FAST
