@@ -1,4 +1,4 @@
-# aggregated 2026-12-30 01:45 CST, 33 nodes, auto-updated
+# aggregated 2026-12-30 13:45 CST, 33 nodes, auto-updated
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -96,20 +96,6 @@ proxies:
   type: vless
   udp: true
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- name: 🇭🇰 香港 | HKG
-  server: 157.254.25.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-  udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇯🇵JP vless-2181972866
@@ -333,6 +319,16 @@ proxies:
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵JP vless-2225901627
+  network: ws
+  port: 443
+  server: 104.18.99.69
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
 - name: 🇭🇰HK hysteria2-2219622599
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -403,7 +399,6 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -422,6 +417,7 @@ proxy-groups:
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
   - 🇯🇵JP vless-2230567728
+  - 🇯🇵JP vless-2225901627
   - 🇭🇰HK hysteria2-2219622599
   - 🇭🇰HK hysteria2-1871753077
   - 🇭🇰HK hysteria2-1853331617
@@ -443,7 +439,6 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -462,6 +457,7 @@ proxy-groups:
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
   - 🇯🇵JP vless-2230567728
+  - 🇯🇵JP vless-2225901627
 - name: AUTO-HY2
   type: url-test
   url: https://x.com/favicon.ico
@@ -498,7 +494,6 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -517,6 +512,7 @@ proxy-groups:
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
   - 🇯🇵JP vless-2230567728
+  - 🇯🇵JP vless-2225901627
 - name: PROXY
   type: select
   proxies:
@@ -529,7 +525,6 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -548,6 +543,7 @@ proxy-groups:
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
   - 🇯🇵JP vless-2230567728
+  - 🇯🇵JP vless-2225901627
   - 🇭🇰HK hysteria2-2219622599
   - 🇭🇰HK hysteria2-1871753077
   - 🇭🇰HK hysteria2-1853331617
