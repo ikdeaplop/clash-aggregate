@@ -1,4 +1,4 @@
-# aggregated 2027-01-01 01:46 CST, 33 nodes, auto-updated
+# aggregated 2027-01-01 13:45 CST, 33 nodes, auto-updated
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -96,27 +96,19 @@ proxies:
   type: vless
   udp: true
   uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-- name: 🇭🇰 香港 | HKG 2
-  server: 8.217.1.203
+- name: 🇭🇰 香港 | HKG
+  server: 39.109.101.59
   port: 8443
   type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  uuid: 938463b7-7a71-4d2a-872b-9db71009f440
   tls: true
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
+    public-key: gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg
+    short-id: b23efa60
+  servername: www.microsoft.com
   client-fingerprint: chrome
   network: tcp
-  udp: true
-- name: 🇭🇰 香港 | HKG 3
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  sni: www.biliimg.com
-  skip-cert-verify: true
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -331,6 +323,16 @@ proxies:
   type: vless
   udp: true
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+- name: 🇯🇵JP vless-2230567728
+  network: ws
+  port: 443
+  server: 104.17.135.4
+  servername: xx.jimobenpao.com
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
 - name: 🇭🇰HK hysteria2-2219622599
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -401,8 +403,7 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -420,6 +421,7 @@ proxy-groups:
   - 🇯🇵JP vless-2243735688
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
+  - 🇯🇵JP vless-2230567728
   - 🇭🇰HK hysteria2-2219622599
   - 🇭🇰HK hysteria2-1871753077
   - 🇭🇰HK hysteria2-1853331617
@@ -441,8 +443,7 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -460,6 +461,7 @@ proxy-groups:
   - 🇯🇵JP vless-2243735688
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
+  - 🇯🇵JP vless-2230567728
 - name: AUTO-HY2
   type: url-test
   url: https://x.com/favicon.ico
@@ -496,8 +498,7 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -515,6 +516,7 @@ proxy-groups:
   - 🇯🇵JP vless-2243735688
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
+  - 🇯🇵JP vless-2230567728
 - name: PROXY
   type: select
   proxies:
@@ -527,8 +529,7 @@ proxy-groups:
   - 🇭🇰HK vless-2185710361
   - 🇭🇰HK vless-2243639094
   - 🇭🇰HK vless-2241139277
-  - 🇭🇰 香港 | HKG 2
-  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG
   - 🇯🇵JP vless-2181972866
   - 🇯🇵JP vless-2181821056
   - 🇯🇵JP vless-2133240738
@@ -546,6 +547,7 @@ proxy-groups:
   - 🇯🇵JP vless-2243735688
   - 🇯🇵JP vless-2246550266
   - 🇯🇵JP vless-2219643048
+  - 🇯🇵JP vless-2230567728
   - 🇭🇰HK hysteria2-2219622599
   - 🇭🇰HK hysteria2-1871753077
   - 🇭🇰HK hysteria2-1853331617
